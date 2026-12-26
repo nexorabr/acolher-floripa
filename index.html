@@ -1,0 +1,102 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>A Colher Confeitaria Artesanal e Cafeteria | Florianópolis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Inter+Tight:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--cacau:#2e1a14;--cacau2:#4a2c21;--rosa:#e8a5b8;--rosa-f:#a8325e;--tijolo:#e9d8c8;--creme:#fbf3ea;--tx:#2a1810;--pad:clamp(20px,5vw,64px)}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.55 'Inter Tight',sans-serif;color:var(--tx);background:var(--creme)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Young Serif',serif;font-weight:400;line-height:1.08}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;background:var(--rosa-f);color:#fff;font-weight:700;text-decoration:none;border:2px solid var(--cacau);box-shadow:4px 4px 0 var(--cacau);border-radius:3px}
+.btn.r{background:var(--rosa);color:var(--cacau)}
+section,footer{padding:clamp(56px,9vw,104px) var(--pad)}
+.in{max-width:1180px;margin:0 auto}
+.rot{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;margin-bottom:14px;color:var(--rosa-f)}
+.esc .rot{color:var(--rosa)}
+.listra{height:34px;background:repeating-linear-gradient(90deg,var(--rosa) 0 44px,#fff 44px 88px);border-bottom:4px solid var(--cacau)}
+.top{background:var(--cacau);color:var(--creme);padding:0;display:grid;grid-template-columns:minmax(0,1fr)}
+.top .ph{order:-1;aspect-ratio:4/3;overflow:hidden}.top .ph img{width:100%;height:100%;object-fit:cover;object-position:75% 50%}
+.top .tx{padding:36px var(--pad) 56px}
+.logo{font-family:'Young Serif',serif;color:var(--rosa);font-size:16px;letter-spacing:.04em;margin-bottom:18px}
+.top h1{font-size:clamp(42px,11.5vw,88px);margin-bottom:18px}.top h1 em{font-style:normal;color:var(--rosa)}
+.top p.l{font-size:19px;max-width:30em;margin-bottom:26px;color:#ecdccf}
+.bt{display:flex;flex-wrap:wrap;gap:14px}
+.top .btn{box-shadow:4px 4px 0 #000;border-color:#000}
+.top .btn.g{background:transparent;color:var(--creme);border-color:var(--creme);box-shadow:none}
+@media(min-width:900px){.top{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);min-height:min(100svh,820px);align-items:stretch}.top .ph{order:2;aspect-ratio:auto}.top .tx{align-self:center;padding:72px var(--pad)}}
+.nota{background:var(--rosa);color:var(--cacau);padding:22px var(--pad);text-align:center;font-weight:700}
+.nota b{font-family:'Young Serif',serif;font-size:34px;margin-right:8px}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.cd{background:#fff;border:2px solid var(--cacau);box-shadow:5px 5px 0 var(--rosa-f);border-top:10px solid transparent;border-image:repeating-linear-gradient(90deg,var(--rosa) 0 22px,#fff 22px 44px) 10;display:flex;flex-direction:column;min-width:0}
+.cd .pic{aspect-ratio:4/5}.cd .pic img{width:100%;height:100%;object-fit:cover}
+.cb{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}.cb h3{font-size:21px}.cb p{font-size:15px;flex:1}.cb .btn{min-height:44px;padding:8px 14px;font-size:15px}
+.cd:last-child:nth-child(odd){grid-column:1/-1}.cd:last-child:nth-child(odd) .pic{aspect-ratio:16/10}
+@media(min-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.cd:last-child:nth-child(odd){grid-column:auto}.cd:last-child:nth-child(odd) .pic{aspect-ratio:4/5}}
+h2{font-size:clamp(32px,7vw,56px);margin-bottom:28px}
+.casa{background:var(--cacau);color:var(--creme)}
+.casa .in{display:grid;gap:32px;grid-template-columns:minmax(0,1fr);align-items:center}
+.casa img{width:100%;border:2px solid var(--rosa)}.casa p{font-size:19px;margin-bottom:16px;color:#ecdccf}
+@media(min-width:900px){.casa .in{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}}
+.frase{background:var(--rosa);text-align:center;color:var(--cacau)}
+.frase p{font-family:'Young Serif',serif;font-size:clamp(28px,6.5vw,60px);line-height:1.15;max-width:18em;margin:0 auto}
+.dentro .in{display:grid;gap:28px;grid-template-columns:minmax(0,1fr);align-items:center}
+.dentro img{width:100%;border:2px solid var(--cacau);box-shadow:6px 6px 0 var(--rosa-f)}
+@media(min-width:900px){.dentro .in{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}}
+.galeria{background:var(--tijolo)}
+.gal{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.gal div{aspect-ratio:1;overflow:hidden;border:2px solid var(--cacau)}.gal img{width:100%;height:100%;object-fit:cover}
+@media(min-width:900px){.gal{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.dp{background:var(--cacau);color:var(--creme)}
+.dp .gr{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}
+blockquote{background:var(--cacau2);border-left:6px solid var(--rosa);padding:24px}
+blockquote p{font-size:18px;margin-bottom:12px}cite{font-style:normal;font-weight:700;color:var(--rosa)}
+@media(min-width:900px){.dp .gr{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pedido{background:var(--tijolo)}
+[data-pedido]{max-width:640px;background:#fff;border:2px solid var(--cacau);box-shadow:6px 6px 0 var(--rosa-f);padding:24px;display:grid;gap:14px}
+fieldset{border:0;display:grid;gap:10px;padding:0}legend{font-family:'Young Serif',serif;font-size:24px;margin-bottom:10px}
+fieldset label{display:flex;align-items:center;gap:12px;padding:12px 14px;border:2px solid var(--cacau);min-height:48px;cursor:pointer;background:var(--creme);color:var(--tx)}
+label:has(input[type=checkbox]:checked){background:var(--rosa-f);color:#fff}
+label:has(:focus-visible){outline:3px solid var(--cacau);outline-offset:2px}
+input[type=text]{width:100%;padding:12px;border:2px solid var(--cacau);font:inherit;background:var(--creme)}
+[data-msg]{font-size:15px;background:var(--creme);padding:12px;border-left:4px solid var(--rosa-f)}
+.duv .in{max-width:780px}
+details{border-bottom:2px solid var(--cacau);padding:18px 0}summary{font-family:'Young Serif',serif;font-size:21px;cursor:pointer}details p{margin-top:10px}
+.hor{background:var(--cacau);color:var(--creme)}
+.hor .in{display:grid;gap:32px;grid-template-columns:minmax(0,1fr)}
+.hor ul{list-style:none;padding:0}.hor li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--cacau2)}.hor b{color:var(--rosa)}
+.hor address{font-style:normal;font-size:19px;margin-bottom:20px}
+@media(min-width:900px){.hor .in{grid-template-columns:repeat(2,minmax(0,1fr))}}
+footer{background:var(--cacau2);color:#ecdccf;text-align:center;padding-bottom:110px;font-size:15px}
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:9;transform:translateY(170%);transition:transform .3s}
+.fixo.v{transform:none}.fixo .btn{width:100%}
+@media(min-width:900px){.fixo{display:none}footer{padding-bottom:40px}}
+</style></head><body>
+<header class="top"><div class="ph"><img src="img/hero.jpg" alt="Pastel aberto ao meio" data-abre="0"></div>
+<div class="tx"><p class="logo" data-abre="1">A Colher · Confeitaria Artesanal e Cafeteria</p>
+<h1 data-abre="2">Salgado, <em>café e bolo</em> nos Ingleses.</h1>
+<p class="l" data-abre="3">Pastel, bandeja de salgados, bolinhos açucarados e a vitrine de doces. Escolha e peça pelo WhatsApp.</p>
+<div class="bt" data-abre="4" data-cta-topo><a data-btn class="btn" target="_blank" rel="noopener" href="https://wa.me/5548984764721?text=Oi%2C%20A%20Colher%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F">Pedir no WhatsApp</a><a data-btn class="btn g" href="#vitrine">Ver a vitrine</a></div></div></header>
+<div class="listra"></div>
+<div class="nota"><b>5,0</b> no Google, com 489 avaliações</div>
+<section id="vitrine"><div class="in"><p class="rot">A vitrine</p><h2>O que sai da casa.</h2><div class="grid"><article class="cd" data-entra="foto"><div class="pic"><img src="img/pastel.jpg" alt="Pastel" loading="lazy"></div><div class="cb"><h3>Pastel</h3><p>Massa dourada, aberto ao meio na foto.</p><a data-btn class="btn" target="_blank" rel="noopener" href="https://wa.me/5548984764721?text=Oi%2C%20A%20Colher%21%20Vim%20pelo%20site%20e%20quero%20pastel.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F">Pedir este</a></div></article><article class="cd" data-entra="foto"><div class="pic"><img src="img/bandeja.jpg" alt="Bandeja de salgados" loading="lazy"></div><div class="cb"><h3>Bandeja de salgados</h3><p>Salgados de vários formatos, arrumados em bandeja.</p><a data-btn class="btn" target="_blank" rel="noopener" href="https://wa.me/5548984764721?text=Oi%2C%20A%20Colher%21%20Vim%20pelo%20site%20e%20quero%20bandeja%20de%20salgados.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F">Pedir este</a></div></article><article class="cd" data-entra="foto"><div class="pic"><img src="img/bolinhos.jpg" alt="Bolinhos açucarados" loading="lazy"></div><div class="cb"><h3>Bolinhos açucarados</h3><p>Bolinhos cobertos de açúcar, servidos no cesto.</p><a data-btn class="btn" target="_blank" rel="noopener" href="https://wa.me/5548984764721?text=Oi%2C%20A%20Colher%21%20Vim%20pelo%20site%20e%20quero%20bolinhos%20a%C3%A7ucarados.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F">Pedir este</a></div></article><article class="cd" data-entra="foto"><div class="pic"><img src="img/cafe.jpg" alt="Café com salgado" loading="lazy"></div><div class="cb"><h3>Café com salgado</h3><p>Café na xícara, salgado e bolinhos na mesa.</p><a data-btn class="btn" target="_blank" rel="noopener" href="https://wa.me/5548984764721?text=Oi%2C%20A%20Colher%21%20Vim%20pelo%20site%20e%20quero%20caf%C3%A9%20com%20salgado.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F">Pedir este</a></div></article><article class="cd" data-entra="foto"><div class="pic"><img src="img/vitrine.jpg" alt="Vitrine de doces" loading="lazy"></div><div class="cb"><h3>Vitrine de doces</h3><p>Bolos e tortas na vitrine refrigerada do balcão.</p><a data-btn class="btn" target="_blank" rel="noopener" href="https://wa.me/5548984764721?text=Oi%2C%20A%20Colher%21%20Vim%20pelo%20site%20e%20quero%20vitrine%20de%20doces.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F">Pedir este</a></div></article></div></div></section>
+<section class="casa"><div class="in" data-entra="foto"><div><p class="rot" style="color:var(--rosa)">A casa</p><h2>Toldo listrado, nos Ingleses Norte.</h2><p>A casa fica na Rod. Armando Calil Bulos, 5612, Sala 5. É só procurar o toldo rosa e branco.</p><p>Quem passa leva salgado e bolo no balcão, e quem fica toma o café na mesa.</p><a data-btn class="btn r" target="_blank" rel="noopener" href="https://maps.google.com/?cid=14377026254775496394">Ver no mapa</a></div><div class="pic"><img src="img/fachada.jpg" alt="Fachada da A Colher com toldo listrado rosa e branco" loading="lazy"></div></div></section>
+<section class="frase"><p data-palavras>Café quente, salgado e bolo na vitrine.</p></section>
+<section class="dentro"><div class="in"><div data-entra="foto"><div class="pic"><img src="img/balcao.jpg" alt="Balcão e vitrine da loja" loading="lazy"></div></div><div><p class="rot">Por dentro</p><h2>Parede de tijolo e balcão de vidro.</h2><p>No balcão, a vitrine de bolos e tortas. Pergunte no WhatsApp o que tem hoje.</p></div></div></section>
+<section class="galeria"><div class="in"><p class="rot">Galeria</p><h2>De perto.</h2><div class="gal"><div class="g0"><img src="img/g-recheio.jpg" alt="Recheio do pastel" loading="lazy"></div><div class="g1"><img src="img/g-cesto.jpg" alt="Bolinhos no pote branco" loading="lazy"></div><div class="g2"><img src="img/g-acucar.jpg" alt="Bolinhos com açúcar" loading="lazy"></div><div class="g3"><img src="img/g-bandeja1.jpg" alt="Salgados na caixa" loading="lazy"></div><div class="g4"><img src="img/g-toldo.jpg" alt="Toldo listrado da fachada" loading="lazy"></div><div class="g5"><img src="img/g-bandeja2.jpg" alt="Bandeja de salgados" loading="lazy"></div></div></div></section>
+<section class="dp esc"><div class="in"><p class="rot">Quem deu 5 estrelas</p><h2>O que dizem no Google.</h2><div class="gr"><blockquote data-entra="sobe"><p>Os bolos, especialmente o de chocolate e o de quatro leites, são os melhores que já comi na ilha. As porções são bem generosas! Também adorei as coxinhas e os outros salgados que vendem. O atendimento é realmente excelente, muito atencioso.</p><cite>Leonardo D., no Google</cite></blockquote><blockquote data-entra="sobe"><p>Fui com a família e fomos muito bem atendidos, do início ao fim. As tortas são maravilhosas, muito bem feitas e as fatias são generosas. Indico muito!</p><cite>Andressa P., no Google</cite></blockquote><blockquote data-entra="sobe"><p>Tive uma experiência maravilhosa na confeitaria A Colher dos Ingleses! O atendimento de todos foi excelente, com muita simpatia, atenção e carinho. Os salgados são deliciosos, mas o destaque especial vai para o vulcão, um bolinho simplesmente irresistível, uma verdadeira delícia! E, para completar, aquele cafezinho maravilhoso que deixa tudo ainda melhor. Recomendo muito!</p><cite>Jennifer C., no Google</cite></blockquote><blockquote data-entra="sobe"><p>Excelente experiência! Uma empresa que merece muitos elogios! Café delicioso, bolos fresquinhos, salgados muito saborosos e tudo preparado com muito capricho. Além da qualidade dos produtos, o atendimento é maravilhoso: equipe atenciosa, educada e sempre muito receptiva.</p><cite>Ande M., no Google</cite></blockquote></div></div></section>
+<section class="pedido" id="pedido"><div class="in"><p class="rot">Monte o pedido</p><h2>Escolha e mande.</h2>
+<form data-pedido="5548984764721" data-oi="Oi, A Colher! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?"><fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="pastel" checked>Pastel</label><label><input type="checkbox" value="salgados">Salgados</label><label><input type="checkbox" value="bolinhos açucarados">Bolinhos açucarados</label><label><input type="checkbox" value="café">Café</label><label><input type="checkbox" value="bolos e tortas">Bolos e tortas</label></fieldset><label for="det" style="font-weight:700">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas"><p data-msg aria-live="polite">Oi, A Colher! Vim pelo site e quero fazer um pedido.</p><a data-btn data-envia class="btn" href="https://wa.me/5548984764721" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="duv"><div class="in"><p class="rot">Dúvidas</p><h2>Antes de pedir.</h2><details><summary>Como faço o pedido?</summary><p>Escolha os itens em Monte o pedido ou toque em Pedir no item. A mensagem já vai pronta para o WhatsApp da casa.</p></details><details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, pelo WhatsApp.</p></details><details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details><details><summary>Qual o horário?</summary><p>De segunda a sexta, das 12h às 19h. Sábado, das 12h às 18h30. Domingo fechado.</p></details><details><summary>Dá para ir até aí?</summary><p>Dá. A casa fica na Rod. Armando Calil Bulos, 5612, Sala 5, Ingleses Norte, em Florianópolis.</p></details><details><summary>Posso encomendar uma bandeja?</summary><p>Pergunte no WhatsApp o que tem disponível e como combinar.</p></details></div></section>
+<section class="hor esc"><div class="in"><div><p class="rot">Horário e endereço</p><h2>Venha tomar um café.</h2><address>Rod. Armando Calil Bulos, 5612, Sala 5<br>Ingleses Norte, Florianópolis - SC<br>CEP 88058-001</address><a data-btn class="btn r" target="_blank" rel="noopener" href="https://maps.google.com/?cid=14377026254775496394">Abrir no mapa</a></div><ul><li><span>Segunda a sexta</span><b>12:00 às 19:00</b></li><li><span>Sábado</span><b>12:00 às 18:30</b></li><li><span>Domingo</span><b>Fechado</b></li></ul></div></section>
+<footer>A Colher Confeitaria Artesanal e Cafeteria · Florianópolis</footer>
+<div class="fixo" id="fx"><a data-btn class="btn" target="_blank" rel="noopener" href="https://wa.me/5548984764721?text=Oi%2C%20A%20Colher%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F">Pedir no WhatsApp</a></div>
+<script>addEventListener('scroll',function(){document.getElementById('fx').classList.toggle('v',scrollY>700)},{passive:true})</script>
+<script src="kit.js" defer></script><!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
